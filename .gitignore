@@ -1,1 +1,68 @@
-/target
+# ===============================
+# Rust / Cargo
+# ===============================
+
+# Compiled artifacts (for ALL nested crates)
+**/target/
+
+# Cargo lockfile
+# Keep this if you're building binaries or applications
+# Ignore it if you're building a library
+Cargo.lock
+
+# Rustfmt backup files
+**/*.rs.bk
+
+# ===============================
+# IDEs & Editors
+# ===============================
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# IntelliJ / RustRover / CLion
+.idea/
+*.iml
+
+# Vim
+*.swp
+*.swo
+
+# ===============================
+# OS / System files
+# ===============================
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# ===============================
+# Logs & Temp
+# ===============================
+*.log
+*.tmp
+
+# ===============================
+# Environment / Secrets
+# ===============================
+.env
+.env.*
+!.env.example
+
+# ===============================
+# Coverage & Profiling
+# ===============================
+coverage/
+*.profraw
+*.profdata
+
+# ===============================
+# Build tools / Misc
+# ===============================
+dist/
+out/
